@@ -19,10 +19,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://thelawgicalacademy.com',
+    url: 'https://www.thelawgicalacademy.in',
     title: 'The Lawgical Academy | Premier Judicial & Prosecution Coaching',
     description:
-      'Mastering the Law with Precision, Rigour & Logic. Specialized coaching for Judicial Services and ADPO examinations.',
+      'Where Legal Knowledge Meets Judicial Aspirations. Specialized coaching for Civil Judge, MP ADPO, CLAT PG & UGC-NET Law.',
     siteName: 'The Lawgical Academy',
   },
 };

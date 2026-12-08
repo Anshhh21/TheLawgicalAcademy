@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://thelawgicalacademy.com/sitemap.xml',
+    sitemap: 'https://www.thelawgicalacademy.in/sitemap.xml',
   };
 }
 
